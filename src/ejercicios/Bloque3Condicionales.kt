@@ -16,7 +16,6 @@ fun ejecutarBloque3() {
         println("No puede votar")
     }
 
-
     // IF COMO EXPRESION
     println("\nEjercicio 2: If como Expresión")
 

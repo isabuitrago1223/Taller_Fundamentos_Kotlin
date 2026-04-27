@@ -4,7 +4,6 @@ fun ejecutarBloque6() {
 
     println("\n-BLOQUE 6: COLECCIONES Y EXTENSIONES-")
 
-
     // LISTA DE COMPRAS
     println("\nEjercicio 1: Lista de Compras")
 

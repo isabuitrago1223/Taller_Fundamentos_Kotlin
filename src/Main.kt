@@ -10,6 +10,5 @@ fun main() {
     ejecutarBloque4()
     ejecutarBloque5()
     ejecutarBloque6()
-
     println("Finalizacion del Taller Practico De Kotlin")
 }

@@ -4,7 +4,6 @@ fun ejecutarBloque4() {
 
     println("\n-BLOQUE 4: CICLOS Y BUCLES-")
 
-
     // CONTEO SIMPLE
     println("\nEjercicio 1: Conteo Simple")
 

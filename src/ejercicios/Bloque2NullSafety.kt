@@ -4,7 +4,6 @@ fun ejecutarBloque2() {
 
     println("\n-BLOQUE 2: NULL SAFETY-")
 
-
     // 1. Optional
     println("\nEjercicio 1: Optional")
 

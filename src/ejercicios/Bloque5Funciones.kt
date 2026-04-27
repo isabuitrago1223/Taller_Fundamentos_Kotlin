@@ -4,7 +4,6 @@ fun ejecutarBloque5() {
 
     println("\n-BLOQUE 5: FUNCIONES Y PARÁMETROS-")
 
-
     //SALUDO PERSONALIZADO
     println("\nEjercicio 1: Saludo Personalizado")
 

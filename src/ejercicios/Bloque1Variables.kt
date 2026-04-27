@@ -22,7 +22,6 @@ fun ejecutarBloque1() {
 
     println("Nueva ciudad: $ciudad")
 
-
     // 2. Calculadora de años
     println("\nEjercicio 2: Calculadora de Años")
 
